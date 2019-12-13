@@ -1,4 +1,6 @@
-# NetworkingUDF add-on
+# NetworkingUDF Add-In
+
+Add-In for MS Excel that contains functions related to networking. The list of functions with short descriptions is below.  
 
 ## Ip2Bin(IP)
 Takes IP as input and returns binary
